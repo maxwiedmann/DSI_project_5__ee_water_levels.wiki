@@ -106,3 +106,11 @@ var lsCompList = years.map(function(year) {
 // Convert the image List to an ImageCollection.
 
 var lsCompCol = ee.ImageCollection.fromImages(lsCompList);
+
+## Defining hand–made tile
+```ee.Geometry.Polygon(
+  [[
+    [-103.84153083119054, 49.083004219142886],
+    [-103.84153083119054, 25.06838270664608],
+    [-85.64817145619054, 25.06838270664608],
+    [-85.64817145619054, 49.083004219142886]```

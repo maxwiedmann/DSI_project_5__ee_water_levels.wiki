@@ -2,7 +2,9 @@ Code outline
 
 1. Specify location (longitude and latitude), default to Houston for now.
 
-2. Get a collection of Landsat images that cover the specified location over a specified number of years. Default to start of Landsat 8 to present day.
+2. Get a collection of Landsat images over time that cover the specified location over a specified number of years. 
+    
+    *Default to start of Landsat 8 to present day.
 
 3. Crop images to a specified geometry around the location.
 

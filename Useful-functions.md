@@ -1,4 +1,4 @@
-Getting water levels: 
+### Getting water levels: 
 ```
 # Load an image.
 image = ee.Image('LANDSAT/LC08/C01/T1_TOA/LC08_044034_20140318')
@@ -10,4 +10,8 @@ ndwiId = ndwiMasked.getMapId({'min': 0.5, 'max': 1, 'palette': ['00FFFF', '0000F
 # Display the map with folium!
 center=[38., -122.5]
 Mapdisplay(center,{'NDWI masked':ndwiId})
+```
+### How to grab an image collection
+
+```collection = ee.ImageCollection('LANDSAT/LC08/C01/T1_TOA').filter(ee.Filter.eq('WRS_PATH', 44)).filter(ee.Filter.eq('WRS_ROW', 34)).filterDate('2014-01-01', '2015-01-01')
 ```

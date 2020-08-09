@@ -1,5 +1,8 @@
-ee.image
+### From this video 
 
+https://www.youtube.com/watch?v=C_Yvg2XGZdI&feature=emb_title
+
+ee.image
 
 region(Geometry) : region of imge to export
 dimensions(in pixels) : width and height of image

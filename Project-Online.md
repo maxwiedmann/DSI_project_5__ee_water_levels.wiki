@@ -6,7 +6,7 @@ Code outline
 
 3. Crop images to a specified geometry around the location.
 
-* Should be able to do with in ee.
+    * Should be able to do with in ee.
 
 4. Apply .normalizedDifference() and count water pixels to get water coverage (in numpy or ee?) for each image.
 

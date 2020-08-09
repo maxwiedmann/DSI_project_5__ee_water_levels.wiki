@@ -25,17 +25,17 @@ collection = ee.ImageCollection('LANDSAT/LC08/C01/T1_TOA')\
 ```
 var targetArea = ee.Feature(ee.Geometry.Polygon( ...
 );
-var dataset = ee.ImageCollection( ...
-                  .filterDate( ...
-                  .filter( ...
-                  .map
+var dataset = ee.ImageCollection( ... ) 
+                  .filterDate( ... ) //some of these are superfluous, 
+                  .filter( ... )     // just trying to be thorough with the "template"
+                  .map( ... );
 
 var tarVisParams = { ... };
-var baseVisParams = { *IDENTICAL TO tarvisparams EXCEPT ADD: (alpha in [0,1] lower is fainter)*
-               opacity:0.3
-               };
-Map.addLayer(dataset, baseVisParams , 'RGBbase');
-Map.addLayer(dataset.clip(targetArea), tarVisParams , 'RGBtarget');
+var baseVisParams = { // Identical to tarVisParams EXCEPT add this line:
+               opacity:0.3 
+               }; // (opacity in [0,1], lower is fainter and <.5 is recommended)
+Map.addLayer(dataset, baseVisParams , 'VisBase');
+Map.addLayer(dataset.clip(targetArea), tarVisParams , 'VisTarget');
 
 Map.centerObject(targetArea);
 ```

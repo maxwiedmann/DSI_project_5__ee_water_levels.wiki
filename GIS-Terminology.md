@@ -1,0 +1,1 @@
+[Landsat file naming convention](https://docs.opendata.aws/landsat-pds/readme.html)

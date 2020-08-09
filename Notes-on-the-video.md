@@ -1,0 +1,1 @@
+Add a link to the video, write notes underneath it. (timestamps are super helpful!)

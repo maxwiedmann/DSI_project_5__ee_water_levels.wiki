@@ -19,3 +19,23 @@ collection = ee.ImageCollection('LANDSAT/LC08/C01/T1_TOA')\
 .filter(ee.Filter.eq('WRS_ROW', 34))\
 .filterDate('2014-01-01', '2015-01-01')
 ```
+
+### Highlighting a target area using opacity (or any layer property using a geometry)
+[Example code](https://code.earthengine.google.com/67cf6f84b2712bde09a4b2815060db6c)
+```
+var targetArea = ee.Feature(ee.Geometry.Polygon( ...
+);
+var dataset = ee.ImageCollection( ...
+                  .filterDate( ...
+                  .filter( ...
+                  .map
+
+var tarVisParams = { ... };
+var baseVisParams = { *IDENTICAL TO tarvisparams EXCEPT ADD: (alpha in [0,1] lower is fainter)*
+               opacity:0.3
+               };
+Map.addLayer(dataset, baseVisParams , 'RGBbase');
+Map.addLayer(dataset.clip(targetArea), tarVisParams , 'RGBtarget');
+
+Map.centerObject(targetArea);
+```

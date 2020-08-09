@@ -36,13 +36,13 @@ image.visualize --> method converts image to 8-bit RGB image for display/export
 
 //obtaining native scale of RGB bands
 
-{img name}.projection().nominalScale().getInfo()
+`{img name}.projection().nominalScale().getInfo()`
 
 Export.image.
 
 Map.addLayer() = adding bands to location
 
-ee.ImafeCollection.filterDate()
+`ee.ImageCollection.filterDate()`
 
 
 // Assemble a collection of Landsat surface reflectance images for a given
